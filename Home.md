@@ -10,12 +10,15 @@ Current Status: Maintenance Mode / Paused
 If you are cloning this repo or opening an issue, please note that major development is currently frozen until the summer. I am a Computer Engineering student, and this semester's load of electrical and optical physics, multivariable calculus, and core engineering courses is taking 100% of my bandwidth to maintain a 4.0.
 
 I am daily-driving this setup, but non-critical bug fixes and feature development are on hold.
+
 🗺️ Roadmap & Known Issues
 
 Here is the current state of the tooling and the hit-list for the summer rewrite:
+
 1. The Hyprland Deprecation (Pending)
 
 I am heavily considering dropping Hyprland support entirely. Niri has proven to be incredibly stable, and an iGPU-only Sway session handles my battery-optimized workflows perfectly. Hyprland is currently introducing unnecessary friction and edge-case bugs that I don't have a personal use-case for anymore. The future stack will likely be streamlined to Niri, Sway, and GNOME.
+
 2. TUI & Application Status
 
     Calendar TUI (cal-tui): Currently a Work in Progress. The underlying engine and recurrence logic are being built, but the interface is not finished.
