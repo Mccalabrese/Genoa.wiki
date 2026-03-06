@@ -25,8 +25,6 @@ I am heavily considering dropping Hyprland support entirely. Niri has proven to 
 
     Finance TUI (finance-tui): Bugged. The application is currently failing to save watchlist stocks to disk. Needs a patch to the local storage logic.
 
-    Music Player: The YouTube Music integration is dead. I am currently transitioning the stack to use a local/alternative player (Pear), but the integration scripts and Waybar modules have not been fully updated to reflect this change yet.
-
 3. Desktop Environment Bugs
 
     Sway Installation Script: Bugged. The installer currently fails to generate the Sway launch script for non-NVIDIA machines. If you are installing this on an Intel/AMD-only system, you will need to manually write the Sway launch variables.
