@@ -27,8 +27,6 @@ I am heavily considering dropping Hyprland support entirely. Niri has proven to 
 
 3. Desktop Environment Bugs
 
-    Sway Installation Script: Bugged. The installer currently fails to generate the Sway launch script for non-NVIDIA machines. If you are installing this on an Intel/AMD-only system, you will need to manually write the Sway launch variables.
-
     Sway Sidebar: Bugged. When media is actively playing, the music module causes the sidebar to miscalculate its geometry, cutting off the bottom of the screen.
 
 Documentation and setup guides will be updated alongside the codebase this summer. Feel free to fork and tinker, but beware of the rough edges.
