@@ -23,8 +23,4 @@ I am heavily considering dropping Hyprland support entirely. Niri has proven to 
 
     Calendar TUI (cal-tui): Currently a Work in Progress. The underlying engine and recurrence logic are being built, but the interface is not finished.
 
-3. Desktop Environment Bugs
-
-    Sway Sidebar: Bugged. When media is actively playing, the music module causes the sidebar to miscalculate its geometry, cutting off the bottom of the screen.
-
 Documentation and setup guides will be updated alongside the codebase this summer. Feel free to fork and tinker, but beware of the rough edges.
