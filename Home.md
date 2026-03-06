@@ -6,7 +6,7 @@ Built from the ground up to handle dynamic power management, complex displays, a
 ## ⚠️ Development Status: Spring 2026 (Midterm Update)
 **Current Status:** Active / Refactoring
 
-I am a Computer Engineering student balancing this project with a heavy courseload (electrical/optical physics, multivariable calc). After a successful midterm sprint, the core system bugs have been squashed!
+I am a Computer Engineering student balancing this project with a heavy courseload (electrical/optical physics, multivariable calc, ENGR classes). After a successful midterm sprint, the core system bugs have been squashed!
 
 ### 🗺️ Roadmap
 * **Calendar TUI (`cal-tui`):** Currently in active development. The underlying time-engine is built, and the UI is being wired up.
